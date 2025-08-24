@@ -1,0 +1,356 @@
+/* --- Global Styles & Radiant Theme Variables --- */
+:root {
+  --bg-color: #0d0c1d;
+  --primary-text-color: #e0e0e0;
+  --secondary-text-color: #a0a0a0;
+  --surface-color: #16152d;
+  --radiant-gradient: linear-gradient(45deg, #8e2de2, #4a00e0, #ff0080);
+  --glow-color: rgba(142, 45, 226, 0.6);
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+html {
+  scroll-behavior: smooth;
+}
+body {
+  font-family: "Poppins", sans-serif;
+  background-color: var(--bg-color);
+  color: var(--primary-text-color);
+}
+.section-title {
+  text-align: center;
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 3rem;
+}
+
+/* --- Header --- */
+.main-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.5rem 5%;
+  background: rgba(13, 12, 29, 0.8);
+  backdrop-filter: blur(10px);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+.logo {
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+.main-nav a {
+  color: var(--primary-text-color);
+  text-decoration: none;
+  margin-left: 2rem;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+.main-nav a:hover {
+  color: #fff;
+}
+
+/* --- Hero Section --- */
+.hero {
+  text-align: center;
+  padding: 6rem 2rem;
+}
+.hero-content {
+  max-width: 800px;
+  margin: auto;
+}
+.hero-title {
+  font-size: clamp(2.5rem, 5vw, 4rem);
+  font-weight: 800;
+  line-height: 1.2;
+  margin-bottom: 1rem;
+}
+.gradient-text {
+  background: var(--radiant-gradient);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  color: transparent;
+}
+.hero-subtitle {
+  font-size: 1.1rem;
+  color: var(--secondary-text-color);
+  margin-bottom: 2rem;
+  max-width: 600px;
+  margin-inline: auto;
+}
+.cta-button {
+  display: inline-block;
+  background: var(--radiant-gradient);
+  color: #fff;
+  padding: 0.8rem 2.5rem;
+  border-radius: 50px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  box-shadow: 0 0 20px var(--glow-color);
+}
+.cta-button:hover {
+  transform: scale(1.05) translateY(-3px);
+  box-shadow: 0 0 30px var(--glow-color);
+}
+
+/* --- Services Section --- */
+.services {
+  padding: 6rem 5%;
+}
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2rem;
+}
+.service-card {
+  background: var(--surface-color);
+  padding: 2.5rem 2rem;
+  border-radius: 15px;
+  text-align: center;
+  border: 1px solid #2a2949;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.service-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+.service-icon {
+  margin-bottom: 1.5rem;
+}
+.service-icon svg {
+  width: 50px;
+  height: 50px;
+  color: #8e2de2;
+}
+.service-card h3 {
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+  color: #fff;
+}
+.service-card p {
+  color: var(--secondary-text-color);
+}
+
+/* --- Portfolio Section --- */
+.portfolio-container {
+  padding: 4rem 5%;
+}
+.filter-nav {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-bottom: 3rem;
+}
+.filter-btn {
+  /* Style remains the same */
+}
+.portfolio-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+  gap: 2.5rem;
+}
+.portfolio-item-wrapper {
+  /* Style remains the same */
+}
+.portfolio-item-wrapper.hide {
+  /* Style remains the same */
+}
+.portfolio-item {
+  aspect-ratio: 9 / 16; /* other styles remain */
+}
+
+/* --- Enhanced Footer --- */
+.main-footer {
+  background: var(--surface-color);
+  padding: 4rem 5% 2rem;
+  border-top: 1px solid #2a2949;
+}
+.footer-container {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 2rem;
+  margin-bottom: 3rem;
+}
+.footer-column {
+  flex: 1;
+  min-width: 220px;
+}
+.footer-column h3 {
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+}
+.footer-column h4 {
+  font-size: 1.2rem;
+  margin-bottom: 1rem;
+  color: #fff;
+}
+.footer-column p {
+  color: var(--secondary-text-color);
+}
+.footer-column.links ul {
+  list-style: none;
+}
+.footer-column.links li {
+  margin-bottom: 0.5rem;
+}
+.footer-column.links a {
+  color: var(--secondary-text-color);
+  text-decoration: none;
+  transition: color 0.3s, padding-left 0.3s;
+}
+.footer-column.links a:hover {
+  color: #fff;
+  padding-left: 5px;
+}
+.social-icons {
+  display: flex;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+.social-icons a {
+  color: var(--secondary-text-color);
+}
+.social-icons svg {
+  width: 24px;
+  height: 24px;
+  fill: currentColor;
+  transition: all 0.3s;
+}
+.social-icons a:hover {
+  color: #fff;
+  transform: translateY(-3px);
+}
+.footer-bottom {
+  text-align: center;
+  border-top: 1px solid #2a2949;
+  padding-top: 2rem;
+  color: #666;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+  .main-header {
+    flex-direction: column;
+    gap: 1rem;
+  }
+  .footer-container {
+    flex-direction: column;
+    text-align: center;
+  }
+  .social-icons {
+    justify-content: center;
+  }
+}
+
+/* Other existing styles (lightbox, portfolio items etc.) remain the same */
+.portfolio-item-wrapper {
+  position: relative;
+  border-radius: 18px;
+  padding: 3px;
+  background: var(--radiant-gradient);
+  transition: all 0.4s ease;
+}
+.portfolio-item-wrapper:hover {
+  transform: translateY(-10px) scale(1.03);
+  box-shadow: 0 0 30px var(--glow-color);
+}
+.portfolio-item {
+  background: var(--bg-color);
+  border-radius: 15px;
+  overflow: hidden;
+  cursor: pointer;
+  position: relative;
+}
+.portfolio-item video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.portfolio-item-wrapper.hide {
+  transform: scale(0);
+  opacity: 0;
+  width: 0;
+  height: 0;
+  padding: 0;
+  margin: 0;
+  overflow: hidden;
+}
+.overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(
+    to top,
+    rgba(0, 0, 0, 0.8) 0%,
+    rgba(0, 0, 0, 0) 60%
+  );
+  display: flex;
+  align-items: flex-end;
+  padding: 1.5rem;
+  transition: background 0.4s ease;
+}
+.overlay h3 {
+  color: #fff;
+  font-size: 1.3rem;
+  font-weight: 600;
+  opacity: 0;
+  transform: translateY(10px);
+  transition: all 0.4s ease 0.1s;
+}
+.portfolio-item:hover .overlay h3 {
+  opacity: 1;
+  transform: translateY(0);
+}
+.lightbox {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.9);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  opacity: 0;
+  visibility: hidden;
+  transition: all 0.3s ease;
+  z-index: 1000;
+}
+.lightbox.active {
+  opacity: 1;
+  visibility: visible;
+}
+.lightbox-content {
+  position: relative;
+  width: 90%;
+  max-width: 1100px;
+  aspect-ratio: 16 / 9;
+  transform: scale(0.95);
+  transition: transform 0.3s ease;
+}
+.lightbox.active .lightbox-content {
+  transform: scale(1);
+}
+#lightbox-video {
+  width: 100%;
+  height: 100%;
+  border-radius: 5px;
+}
+.close-btn {
+  position: absolute;
+  top: 20px;
+  right: 30px;
+  font-size: 2.5rem;
+  color: white;
+  cursor: pointer;
+}
